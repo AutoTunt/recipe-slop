@@ -1,0 +1,28 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Sprig • Recipe library</title>
+<link rel="stylesheet" href="/style.css">
+<script src="/app.js" defer></script>
+</head>
+<body>
+<header><div class="wrap top">
+<a href="/" class="logo"><svg width="36" height="38" viewBox="0 0 40 40" fill="currentColor"><path d="M18 36Q20 21 8 14Q1 11 2 5Q21 4 19 21Q14 13 9 12Q18 18 20 24Q22 17 31 11Q23 14 21 18Q19 3 39 2C39 15 34 21 25 21Q20 25 21 36Z"/><path d="M19 31Q16 18 2 19Q3 32 16 31L8 24Q16 27 19 36"/></svg>Sprig</a>
+<nav><button id="library" class="active"><i data-i="BookOpen"></i>Library</button><button id="favorites"><i data-i="Heart"></i>Favorites</button></nav>
+<div class="actions"><button id="api"><i data-i="CodeXml"></i>API</button><button class="primary" id="add"><i data-i="Plus"></i>Import recipe</button></div>
+</div></header>
+<main class="wrap">
+<section class="banner">
+<h1>Recipe library</h1>
+<div class="searcharea">
+<label class="search"><i data-i="Search"></i><input type="search" aria-label="Search" placeholder="Search recipes or ingredients…"></label>
+<button id="filter"><i data-i="SlidersHorizontal"></i>Ingredients</button>
+</div>
+</section>
+<div class="bar"><div id="types"></div><label class="sort"><i data-i="ArrowDownWideNarrow"></i><select id="sort" aria-label="Sort recipes"><option value="">Newest first</option><option value="time">Quickest first</option><option value="title">Title A–Z</option></select><i data-i="ChevronDown"></i></label></div>
+<div id="tags"></div><section id="grid" aria-live="polite">Loading recipes…</section>
+</main>
+<dialog></dialog><div id="toast" role="status" hidden></div>
+</body></html>

@@ -1,0 +1,7 @@
+CREATE TABLE recipes (
+ id TEXT PRIMARY KEY,
+ source TEXT NOT NULL UNIQUE,
+ recipe TEXT NOT NULL,
+ favorite INTEGER DEFAULT 0 NOT NULL,
+ created INTEGER NOT NULL
+);

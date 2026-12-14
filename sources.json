@@ -1,0 +1,96 @@
+{
+  "recipes": [
+    {
+      "id": "r0",
+      "source": "https://www.loveandlemons.com/lemon-pasta/",
+      "title": "Lemon Pasta",
+      "meal": "Dinner"
+    },
+    {
+      "id": "r2",
+      "source": "https://www.loveandlemons.com/greek-salad/",
+      "title": "Greek Salad",
+      "meal": "Lunch"
+    },
+    {
+      "id": "r14",
+      "source": "https://www.recipetineats.com/honey-garlic-salmon/",
+      "title": "Honey Garlic Salmon",
+      "meal": "Dinner"
+    },
+    {
+      "id": "r3",
+      "source": "https://www.loveandlemons.com/banana-pancakes/",
+      "title": "Banana Pancakes",
+      "meal": "Breakfast"
+    },
+    {
+      "id": "r8",
+      "source": "https://www.loveandlemons.com/burrito-bowl/",
+      "title": "Burrito Bowl",
+      "meal": "Lunch"
+    },
+    {
+      "id": "r4",
+      "source": "https://www.loveandlemons.com/chocolate-chip-cookies/",
+      "title": "Chocolate Chip Cookies",
+      "meal": "Dessert"
+    },
+    {
+      "id": "r5",
+      "source": "https://www.loveandlemons.com/tomato-soup/",
+      "title": "Creamy Tomato Soup",
+      "meal": "Lunch"
+    },
+    {
+      "id": "r1",
+      "source": "https://www.loveandlemons.com/avocado-toast/",
+      "title": "Avocado Toast",
+      "meal": "Breakfast"
+    },
+    {
+      "id": "r13",
+      "source": "https://www.recipetineats.com/honey-garlic-chicken/",
+      "title": "Honey Garlic Chicken",
+      "meal": "Dinner"
+    },
+    {
+      "id": "r12",
+      "source": "https://www.loveandlemons.com/hummus/",
+      "title": "Classic Hummus",
+      "meal": "Snack"
+    },
+    {
+      "id": "r7",
+      "source": "https://www.loveandlemons.com/blueberry-muffins/",
+      "title": "Blueberry Muffins",
+      "meal": "Dessert"
+    },
+    {
+      "id": "r6",
+      "source": "https://www.loveandlemons.com/pesto-pasta/",
+      "title": "Pesto Pasta",
+      "meal": "Dinner"
+    }
+  ],
+  "examples": [
+    {
+      "id": "r10",
+      "source": "https://www.loveandlemons.com/shakshuka/",
+      "title": "Shakshuka",
+      "meal": "Breakfast"
+    },
+    {
+      "id": "r11",
+      "source": "https://www.loveandlemons.com/caprese-salad/",
+      "title": "Caprese Salad",
+      "meal": "Lunch"
+    },
+    {
+      "id": "r15",
+      "source": "https://www.recipetineats.com/chicken-tacos/",
+      "title": "Chicken Tacos",
+      "meal": "Dinner"
+    }
+  ]
+}
